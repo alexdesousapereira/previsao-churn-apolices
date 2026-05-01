@@ -1,0 +1,12 @@
+python-dotenv
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+matplotlib
+seaborn
+google-cloud-bigquery
+google-cloud-bigquery-storage
+pyarrow
+db-dtypes
